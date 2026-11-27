@@ -1,0 +1,26 @@
+{
+  "supplier": "Medicorp Healthcare Pvt Ltd",
+  "trade_discount_pct": "10",
+  "cash_discount_pct": "2",
+  "pts_discount_pct": "8",
+  "schemes": [
+    {
+      "buy": 10,
+      "free": 1,
+      "note": "standard scheme, all lines"
+    },
+    {
+      "buy": 5,
+      "free": 1,
+      "product_code": "AMX500",
+      "note": "negotiated separately for the antibiotic range"
+    }
+  ],
+  "min_shelf_life_months": 18,
+  "short_expiry_discount_pct": "15",
+  "expiry_return_window_months": 6,
+  "expiry_return_credit_pct": "100",
+  "credit_days": 30,
+  "min_margin_pct": "18",
+  "source_note": "Annual supply letter, illustrative values"
+}

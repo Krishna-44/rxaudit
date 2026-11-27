@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rxaudit"
+version = "0.1.0"
+description = "Purchase-invoice audit for pharmaceutical distribution: scheme shortfalls, rate and ceiling breaches, tax on the wrong base, short-dated stock and uncredited expiry returns — with landed cost worked out per unit."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Krishna Goyal" }]
+keywords = [
+  "pharmaceutical", "distribution", "purchase-invoice", "audit", "margin",
+  "gst", "accounts-payable", "procurement", "india", "stockist", "dpco",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Healthcare Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Typing :: Typed",
+]
+dependencies = ["pydantic>=2.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+rxaudit = "rxaudit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Krishna-44/rxaudit"
+Issues = "https://github.com/Krishna-44/rxaudit/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["rxaudit"]
+
+[tool.hatch.build.targets.sdist]
+include = ["rxaudit", "samples", "tests", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"

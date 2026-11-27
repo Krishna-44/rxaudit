@@ -1,0 +1,26 @@
+[
+  {
+    "id": "RET-0041",
+    "supplier": "Medicorp Healthcare Pvt Ltd",
+    "product_code": "MET500",
+    "description": "Metformin 500mg Tablets",
+    "batch": "MET/2401",
+    "expiry": "2026-07-31",
+    "qty": "30",
+    "claimed_value": "450.00",
+    "returned_on": "2026-08-20",
+    "credited_value": "0"
+  },
+  {
+    "id": "RET-0038",
+    "supplier": "Medicorp Healthcare Pvt Ltd",
+    "product_code": "PCM650",
+    "description": "Paracetamol 650mg Tablets",
+    "batch": "PCM/2502",
+    "expiry": "2026-06-30",
+    "qty": "50",
+    "claimed_value": "820.00",
+    "returned_on": "2026-09-05",
+    "credited_value": "820.00"
+  }
+]

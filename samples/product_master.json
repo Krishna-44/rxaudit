@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "code": "PCM650",
+      "name": "Paracetamol 650mg Tablets",
+      "pack": "15 tab",
+      "hsn": "3004",
+      "mrp": "32.50",
+      "ptr": "26.00",
+      "pts": "23.40",
+      "gst_pct": "12",
+      "dpco_ceiling": null,
+      "scheduled": false
+    },
+    {
+      "code": "AMX500",
+      "name": "Amoxicillin 500mg Capsules",
+      "pack": "10 cap",
+      "hsn": "3004",
+      "mrp": "98.00",
+      "ptr": "78.40",
+      "pts": "70.56",
+      "gst_pct": "12",
+      "dpco_ceiling": null,
+      "scheduled": false
+    },
+    {
+      "code": "MET500",
+      "name": "Metformin 500mg Tablets",
+      "pack": "20 tab",
+      "hsn": "3004",
+      "mrp": "24.00",
+      "ptr": "19.20",
+      "pts": "17.28",
+      "gst_pct": "12",
+      "dpco_ceiling": "17.50",
+      "scheduled": true
+    },
+    {
+      "code": "ORS200",
+      "name": "ORS Sachet 21.8g",
+      "pack": "1 sachet",
+      "hsn": "3004",
+      "mrp": "22.00",
+      "ptr": "17.60",
+      "pts": "15.84",
+      "gst_pct": "5",
+      "dpco_ceiling": null,
+      "scheduled": false
+    },
+    {
+      "code": "VITD60",
+      "name": "Cholecalciferol 60000 IU",
+      "pack": "4 sachet",
+      "hsn": "3004",
+      "mrp": "85.00",
+      "ptr": "68.00",
+      "pts": "61.20",
+      "gst_pct": "12",
+      "dpco_ceiling": null,
+      "scheduled": false
+    },
+    {
+      "code": "INSGL",
+      "name": "Insulin Glargine 100IU/mL",
+      "pack": "3 mL vial",
+      "hsn": "3004",
+      "mrp": "850.00",
+      "ptr": "680.00",
+      "pts": "612.00",
+      "gst_pct": "5",
+      "dpco_ceiling": null,
+      "scheduled": false
+    },
+    {
+      "code": "CEF1G",
+      "name": "Ceftriaxone 1g Injection",
+      "pack": "1 vial",
+      "hsn": "3004",
+      "mrp": "145.00",
+      "ptr": "116.00",
+      "pts": "104.40",
+      "gst_pct": "12",
+      "dpco_ceiling": null,
+      "scheduled": false
+    }
+  ]
+}
