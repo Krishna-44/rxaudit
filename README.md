@@ -231,6 +231,19 @@ to a supplier.
 - The bundled sample is **synthetic**, and its ladder, tax and ceiling values
   are illustrative. Every figure above is reproducible from `rxaudit demo`.
 
+The sample invoices are *generated*, not typed:
+
+```bash
+python samples/generate.py
+```
+
+Every derived figure — taxable value, tax, invoice totals — is computed, so the
+fixtures are internally consistent except where an error is planted on purpose,
+and each planted error carries a comment saying what it should trigger. CI
+re-runs the generator and fails if the committed data differs, because a tool
+claiming to find real discrepancies must not be finding accidental ones in its
+own fixtures.
+
 ---
 
 ## Input format
